@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696579499591",
+    "project_id": "pashuaahar-2a9cd",
+    "storage_bucket": "pashuaahar-2a9cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696579499591:android:6ef9ee5af6b1aa0cb63362",
+        "android_client_info": {
+          "package_name": "com.example.pashuaahar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDABOc7j6cpy_DQetLI_AnGlaqTbd8CC5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

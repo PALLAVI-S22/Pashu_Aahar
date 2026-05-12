@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Professional Green Theme (Matching the provided UI) -->
+    <color name="primary_green">#1B5E20</color> <!-- Forest Green -->
+    <color name="primary_green_dark">#003300</color>
+    <color name="primary_green_light">#4C8C4A</color>
+    <color name="accent_green">#2E7D32</color>
+
+    <color name="soft_background">#F5F5F5</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_main">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+
+    <!-- Dashboard Status Colors -->
+    <color name="bg_stats_green">#E8F5E9</color>
+    <color name="bg_stats_blue">#E3F2FD</color>
+    <color name="bg_stats_orange">#FFF3E0</color>
+    <color name="bg_stats_red">#FFEBEE</color>
+
+    <color name="icon_green">#4CAF50</color>
+    <color name="icon_blue">#2196F3</color>
+    <color name="icon_orange">#FF9800</color>
+    <color name="icon_red">#F44336</color>
+
+    <!-- Nutrient Colors -->
+    <color name="nutrient_energy">#FFB74D</color>
+    <color name="nutrient_protein">#64B5F6</color>
+    <color name="nutrient_fiber">#81C784</color>
+    <color name="nutrient_minerals">#BA68C8</color>
+
+    <!-- Header Colors -->
+    <color name="header_start">#1B5E20</color>
+    <color name="header_end">#2E7D32</color>
+
+    <!-- Gradient Colors -->
+    <color name="grad_start">#1B5E20</color>
+    <color name="grad_end">#4C8C4A</color>
+
+    <!-- Misc Colors -->
+    <color name="orange_accent">#FF9800</color>
+</resources>
